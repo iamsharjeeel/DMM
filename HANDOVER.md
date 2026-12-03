@@ -7,6 +7,7 @@ Phase 1 informational site with the client-approved **DMM Red + Blue** visual sy
 ## Completed pages
 
 - `/videos` dedicated video library page; awaiting approved video URLs
+- `/book` Transformation memoir order page (checkout URLs/prices/release date in `src/config/book.ts`)
 
 - `/` Home / About
 - `/stories/[slug]` Seven source testimonies
@@ -76,8 +77,20 @@ The speaking page booking form is temporary until a HighLevel speaking calendar 
 - Episode artwork currently uses the show image from RSS for every row
 - Client-side App Router navigations may under-count page views compared to full loads
 
+## Book page (`/book`)
+
+- Why: dedicated order page for Pastor Mayes’s memoir without cart logic
+- Config: `src/config/book.ts` (`bookOrderConfig`) holds release date, cover path, prices, and HighLevel checkout URLs (placeholders + TODO)
+- Copy: `src/content/book.ts`
+- Cover asset: `public/images/book/transformation-cover.jpg` — exact client print cover (217020 bytes); hero uses `aspect-[666/1024]` + `object-contain` with no overlays
+- Sections: hero, about, message/video placeholder, takeaways, purchase cards
+- Nav: primary nav left unchanged; “Book” would collide with “Book Pastor Mayes”
+- Video: `book.message.embedUrl` is `null` until a YouTube/Vimeo URL is supplied
+
 ## Pending client assets
 
+- HighLevel checkout URLs + confirm prices/release date → `src/config/book.ts`
+- Book message video embed URL → `src/content/book.ts` `message.embedUrl`
 - Social URLs → `site.social`
 - Testimonials → `src/content/speaking.ts` `testimonials.items`
 - Story photographs are not used; do not generate them
