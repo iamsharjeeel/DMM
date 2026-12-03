@@ -2,6 +2,7 @@
 
 ## 2026-12-03
 
+- Replaced the `/book` hero cover with the exact client print JPG and display it with `object-contain` at the original portrait ratio
 - Added `/book` order page for *Transformation: A Memoir of Reconciliation & Restoration*, with hero cover, about, video placeholder, takeaways, and HighLevel checkout cards configured in `src/config/book.ts`
 
 ## 2026-10-29 (Preview repair and video embeds)

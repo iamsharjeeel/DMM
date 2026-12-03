@@ -82,14 +82,13 @@ The speaking page booking form is temporary until a HighLevel speaking calendar 
 - Why: dedicated order page for Pastor Mayes’s memoir without cart logic
 - Config: `src/config/book.ts` (`bookOrderConfig`) holds release date, cover path, prices, and HighLevel checkout URLs (placeholders + TODO)
 - Copy: `src/content/book.ts`
-- Cover asset: `public/images/book/transformation-cover.jpg` — replace with the final print cover when available (original attachment was not present in the agent filesystem)
+- Cover asset: `public/images/book/transformation-cover.jpg` — exact client print cover (217020 bytes); hero uses `aspect-[666/1024]` + `object-contain` with no overlays
 - Sections: hero, about, message/video placeholder, takeaways, purchase cards
 - Nav: primary nav left unchanged; “Book” would collide with “Book Pastor Mayes”
 - Video: `book.message.embedUrl` is `null` until a YouTube/Vimeo URL is supplied
 
 ## Pending client assets
 
-- Final print cover JPG → `public/images/book/transformation-cover.jpg`
 - HighLevel checkout URLs + confirm prices/release date → `src/config/book.ts`
 - Book message video embed URL → `src/content/book.ts` `message.embedUrl`
 - Social URLs → `site.social`

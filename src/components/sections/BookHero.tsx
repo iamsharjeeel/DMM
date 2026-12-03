@@ -11,25 +11,15 @@ export function BookHero() {
     <section className="bg-ivory">
       <Container className="grid items-center gap-12 py-[var(--space-hero)] lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
         <div className="hero-enter mx-auto w-full max-w-[22rem] lg:mx-0 lg:max-w-none">
-          <figure className="relative">
-            <span
-              aria-hidden="true"
-              className="absolute -top-2.5 -left-2.5 hidden h-14 w-14 border-t border-l border-red sm:block"
+          <figure className="relative aspect-[666/1024] w-full">
+            <Image
+              src={hero.cover.src}
+              alt={hero.cover.alt}
+              fill
+              preload
+              sizes="(max-width: 1024px) 88vw, 420px"
+              className="object-contain"
             />
-            <span
-              aria-hidden="true"
-              className="absolute -right-2.5 -bottom-2.5 hidden h-14 w-14 border-r border-b border-red sm:block"
-            />
-            <div className="img-zoom relative aspect-[3/4] overflow-hidden bg-blue-deep shadow-[var(--shadow-soft)]">
-              <Image
-                src={hero.cover.src}
-                alt={hero.cover.alt}
-                fill
-                preload
-                sizes="(max-width: 1024px) 88vw, 420px"
-                className="object-cover"
-              />
-            </div>
           </figure>
         </div>
 
