@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-03
+
+- Added `/book` order page for *Transformation: A Memoir of Reconciliation & Restoration*, with hero cover, about, video placeholder, takeaways, and HighLevel checkout cards configured in `src/config/book.ts`
+
 ## 2026-10-29 (Preview repair and video embeds)
 
 - Fixed a missing comma in the Listen archive copy that prevented Next.js builds.
