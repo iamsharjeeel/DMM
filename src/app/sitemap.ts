@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: getCanonicalUrl(site.routes.videos) },
     { url: getCanonicalUrl(site.routes.speaking) },
     { url: getCanonicalUrl(site.routes.prayer) },
+    { url: getCanonicalUrl(site.routes.book) },
     ...stories.map((story) => ({
       url: getCanonicalUrl(getStoryPath(story.slug)),
     })),
