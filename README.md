@@ -42,7 +42,7 @@ npm run import:episodes
 - `/episodes` Loving Everyone Always audio archive
 - `/speaking` Speaking + booking form
 - `/prayer-requests` Prayer request form
-- `/book` Transformation memoir order page (HighLevel checkout links in `src/config/book.ts`)
+- `/book` Transformation memoir order page (single paperback; Stripe `checkoutUrl` slot in `src/config/book.ts`)
 - `/booking` Direct-link HighLevel prayer-call calendar
 - `/privacy` Privacy Policy
 - `/terms` Terms of Service

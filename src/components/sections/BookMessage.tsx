@@ -9,33 +9,21 @@ export function BookMessage() {
 
   return (
     <Section tone="ivory">
-      <Container className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
+      <Container className="grid items-center gap-10 lg:grid-cols-[minmax(0,18rem)_minmax(0,1fr)] lg:gap-14 xl:grid-cols-[minmax(0,20rem)_minmax(0,1fr)]">
         <Reveal>
-          <div className="relative aspect-video overflow-hidden bg-blue-deep">
-            {message.embedUrl ? (
-              <iframe
-                src={message.embedUrl}
-                title={message.heading}
-                className="absolute inset-0 h-full w-full border-0"
-                loading="lazy"
-                referrerPolicy="strict-origin-when-cross-origin"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowFullScreen
-              />
-            ) : (
-              <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 px-6 text-center">
-                <span
-                  aria-hidden="true"
-                  className="flex h-14 w-14 items-center justify-center rounded-full border border-cream/45"
-                >
-                  <span className="ml-1 border-y-[8px] border-l-[14px] border-y-transparent border-l-cream" />
-                </span>
-                <p className="eyebrow text-cream/70">{message.videoLabel}</p>
-                <p className="max-w-sm text-sm leading-relaxed text-cream/65">
-                  {message.videoNote}
-                </p>
-              </div>
-            )}
+          <div className="mx-auto w-full max-w-[18rem] lg:mx-0 lg:max-w-none">
+            <div className="relative aspect-[9/16] overflow-hidden bg-blue-deep">
+              <video
+                className="absolute inset-0 h-full w-full object-cover"
+                controls
+                playsInline
+                preload="metadata"
+                poster={message.video.poster}
+                aria-label={message.heading}
+              >
+                <source src={message.video.src} type="video/mp4" />
+              </video>
+            </div>
           </div>
         </Reveal>
 

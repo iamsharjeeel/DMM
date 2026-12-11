@@ -24,7 +24,7 @@ export function BookHero() {
         </div>
 
         <div className="hero-enter min-w-0">
-          <p className="eyebrow text-blue">{hero.releaseDate}</p>
+          <p className="eyebrow text-blue">Paperback</p>
           <AccentRule className="mt-5" />
           <h1 className="display-lg mt-6 max-w-[14ch] text-balance">{hero.title}</h1>
           <p className="mt-4 max-w-xl font-display text-2xl italic leading-snug text-ink sm:text-[1.85rem]">

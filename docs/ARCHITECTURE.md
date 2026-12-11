@@ -14,7 +14,7 @@ Next.js 16 App Router, React 19, TypeScript strict, Tailwind CSS 4. npm lockfile
 | `/videos` | `src/app/videos/page.tsx` | Video library; empty state until videos are supplied |
 | `/speaking` | `src/app/speaking/page.tsx` | Includes `#booking` |
 | `/prayer-requests` | `src/app/prayer-requests/page.tsx` | Calmer ivory/cream page |
-| `/book` | `src/app/book/page.tsx` | Transformation memoir order page; checkout via HighLevel URLs |
+| `/book` | `src/app/book/page.tsx` | Transformation memoir order page; nullable Stripe `checkoutUrl` in `bookOrderConfig` |
 | `/booking` | `src/app/booking/page.tsx` | Direct-link HighLevel prayer-call calendar |
 | `/privacy` | `src/app/privacy/page.tsx` | Privacy Policy |
 | `/terms` | `src/app/terms/page.tsx` | Terms of Service |
@@ -66,7 +66,7 @@ Copy is separated from JSX:
 - `src/content/episodes.catalogue.json` (generated from RSS)
 - `src/content/book.ts`
 
-Site-wide values: `src/config/site.ts`. Book checkout URLs, prices, and release date: `src/config/book.ts` (`bookOrderConfig`). Compliance identity and SMS consent copy: `src/config/compliance.ts`. Podcast RSS URL: `site.podcast.rssUrl`. HighLevel script src and default tracking ID: `highLevelTracking` in the same file. GTM container ID: `googleTagManager` in the same file. Story lookup helpers: `src/lib/stories.ts`.
+Site-wide values: `src/config/site.ts`. Book product, welcome video paths, and nullable Stripe checkout URL: `src/config/book.ts` (`bookOrderConfig`). Compliance identity and SMS consent copy: `src/config/compliance.ts`. Podcast RSS URL: `site.podcast.rssUrl`. HighLevel script src and default tracking ID: `highLevelTracking` in the same file. GTM container ID: `googleTagManager` in the same file. Story lookup helpers: `src/lib/stories.ts`.
 
 ## Forms
 

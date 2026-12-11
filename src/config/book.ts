@@ -1,30 +1,17 @@
-// TODO: Replace placeholder checkout URLs, prices, and releaseDate with final HighLevel values before launch.
 export const bookOrderConfig = {
-  releaseDate: "Coming soon",
   coverImage: "/images/book/transformation-cover.jpg",
-  options: [
-    {
-      id: "paperback",
-      title: "Paperback",
-      priceLabel: "$19.99",
-      description: "One personal copy to read, underline, and share.",
-      checkoutUrl: "#",
-    },
-    {
-      id: "signed",
-      title: "Signed edition",
-      priceLabel: "$29.99",
-      description: "A paperback signed by Pastor Mayes.",
-      checkoutUrl: "#",
-    },
-    {
-      id: "church-bundle",
-      title: "Church bundle",
-      priceLabel: "$149.99",
-      description: "Ten copies for your group, class, or church family.",
-      checkoutUrl: "#",
-    },
-  ],
+  video: {
+    src: "/videos/book/pastor-welcome.mp4",
+    poster: "/images/book/pastor-welcome-poster.jpg",
+  },
+  product: {
+    id: "paperback",
+    title: "Paperback",
+    priceLabel: "$19.59",
+    description: "One personal copy to read, underline, and share.",
+  },
+  // TODO: Set to the Stripe payment link when ready. Leave null for a live-ready page with no checkout CTA.
+  checkoutUrl: null as string | null,
 } as const;
 
-export type BookOrderOption = (typeof bookOrderConfig.options)[number];
+export type BookProduct = typeof bookOrderConfig.product;

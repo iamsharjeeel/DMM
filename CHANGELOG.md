@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-11
+
+- Wired Pastor Mayes’s welcome video on `/book` (portrait HTML5 player + poster), set a single paperback price of $19.59, and made checkout a nullable Stripe slot with an email CTA when unset
+
 ## 2026-12-03
 
 - Replaced the `/book` hero cover with the exact client print JPG and display it with `object-contain` at the original portrait ratio

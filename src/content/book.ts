@@ -8,14 +8,13 @@ export const book = {
       "Order Transformation: A Memoir of Reconciliation & Restoration by Donald Mayes—a warm Christian memoir of grace, reconciliation, and restoration.",
   },
   hero: {
-    releaseDate: bookOrderConfig.releaseDate,
     title: "Transformation",
     subtitle: "A Memoir of Reconciliation & Restoration",
     tagline: "Grace met him where he was—and opened a way forward.",
-    formatPrice: `Paperback | ${bookOrderConfig.options[0].priceLabel}`,
+    formatPrice: `Paperback | ${bookOrderConfig.product.priceLabel}`,
     cta: {
       href: "#purchase",
-      label: "Order your copy",
+      label: "Get your copy",
     },
     cover: {
       src: bookOrderConfig.coverImage,
@@ -32,12 +31,8 @@ export const book = {
   message: {
     eyebrow: "A word from Pastor Mayes",
     heading: "The heart behind the book",
-    body: "Before you order, hear a short word from Pastor Mayes about why this memoir matters—and how grace still meets us where we are.",
-    videoLabel: "Video message coming soon",
-    videoNote:
-      "This placeholder is ready for a YouTube or Vimeo embed. Replace it when the message is available.",
-    // TODO: Replace null with a YouTube or Vimeo embed URL when ready.
-    embedUrl: null as string | null,
+    body: "Hear a short welcome from Pastor Mayes about why this memoir matters—and how grace still meets us where we are.",
+    video: bookOrderConfig.video,
   },
   takeaways: {
     heading: "What readers will learn",
@@ -63,7 +58,7 @@ export const book = {
   purchase: {
     id: "purchase",
     heading: "Get your copy",
-    support: `Shipping is handled at checkout. Questions? Email ${site.email}.`,
+    support: `One paperback copy of Transformation. Questions? Email ${site.email}.`,
     ctaLabel: "Order now",
   },
 } as const;
