@@ -47,7 +47,9 @@ export function BookPurchase() {
               </a>
             ) : (
               <a
-                href={`mailto:${site.email}?subject=${encodeURIComponent("Transformation paperback")}`}
+                href={`mailto:${site.email}?subject=${encodeURIComponent("Book Order — Transformation")}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className={buttonClassName({
                   variant: "secondary",
                   size: "lg",

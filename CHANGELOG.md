@@ -2,6 +2,7 @@
 
 ## 2026-12-11
 
+- Framed the `/book` welcome video with a navy-and-crimson layered border, soft elevation, and rounded corners; fixed “Email to order” to open a `mailto:` composer in a new tab without reloading `/book`
 - Wired Pastor Mayes’s welcome video on `/book` (portrait HTML5 player + poster), set a single paperback price of $19.59, and made checkout a nullable Stripe slot with an email CTA when unset
 
 ## 2026-12-03
