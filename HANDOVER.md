@@ -83,8 +83,8 @@ The speaking page booking form is temporary until a HighLevel speaking calendar 
 - Config: `src/config/book.ts` (`bookOrderConfig`) — cover path, welcome video paths, single paperback at `$19.59`, and nullable `checkoutUrl` for a future Stripe link
 - Copy: `src/content/book.ts`
 - Cover asset: `public/images/book/transformation-cover.jpg` — exact client print cover (217020 bytes); hero uses `aspect-[666/1024]` + `object-contain` with no overlays
-- Welcome video: `public/videos/book/pastor-welcome.mp4` with poster `public/images/book/pastor-welcome-poster.jpg` (HTML5 `<video>`, portrait 9:16)
-- Purchase: single paperback card; when `checkoutUrl` is null the page shows an email CTA instead of a dead checkout link
+- Welcome video: `public/videos/book/pastor-welcome.mp4` with poster `public/images/book/pastor-welcome-poster.jpg` (HTML5 `<video>`, portrait 9:16) inside a navy→crimson layered frame with cream inset, rounded corners, and soft blue elevation (`BookMessage`)
+- Purchase: single paperback card; when `checkoutUrl` is null the page shows a plain `<a mailto:>` “Email to order” CTA with `target="_blank"` / `rel="noopener noreferrer"` and subject `Book Order — Transformation` (does not reload `/book`)
 - Nav: primary nav left unchanged; “Book” would collide with “Book Pastor Mayes”
 
 ## Pending client assets
