@@ -58,6 +58,7 @@ export const site = {
     videos: "/videos",
     speaking: "/speaking",
     prayer: "/prayer-requests",
+    book: "/book",
     privacy: "/privacy",
     terms: "/terms",
     smsTerms: "/sms-terms",
