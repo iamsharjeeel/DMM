@@ -13,7 +13,7 @@ export function BookPurchase() {
 
   return (
     <Section id={purchase.id} tone="mist">
-      <Container width="narrow">
+      <Container width="wide">
         <Reveal>
           <SectionHeading heading={purchase.heading} align="center">
             <p>{purchase.support}</p>
@@ -21,14 +21,14 @@ export function BookPurchase() {
         </Reveal>
 
         <Reveal delay={70}>
-          <article className="mx-auto mt-12 grid max-w-2xl gap-6 border border-rule bg-cream px-6 py-8 text-center sm:grid-cols-[minmax(0,14rem)_minmax(0,1fr)] sm:items-center sm:gap-8 sm:px-8 sm:text-left">
+          <article className="mx-auto mt-12 grid w-full max-w-4xl gap-8 border border-rule bg-cream px-6 py-10 text-center sm:px-8 md:grid-cols-[minmax(0,18rem)_minmax(0,1fr)] md:items-center md:gap-10 md:px-10 md:text-left lg:px-12">
             <Image
               src="/images/book/transformation-transparent.png"
               alt="Transformation paperback by Donald Mayes"
               width={400}
               height={400}
-              sizes="220px"
-              className="mx-auto h-auto w-48 object-contain sm:w-full sm:max-w-[220px]"
+              sizes="(min-width: 768px) 288px, 224px"
+              className="mx-auto h-auto w-56 object-contain md:w-full md:max-w-72"
             />
             <div className="min-w-0">
               <h3 className="text-lg font-semibold tracking-[0.01em] text-ink">
