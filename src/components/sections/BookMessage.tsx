@@ -12,17 +12,21 @@ export function BookMessage() {
       <Container className="grid items-center gap-10 lg:grid-cols-[minmax(0,18rem)_minmax(0,1fr)] lg:gap-14 xl:grid-cols-[minmax(0,20rem)_minmax(0,1fr)]">
         <Reveal>
           <div className="mx-auto w-full max-w-[18rem] lg:mx-0 lg:max-w-none">
-            <div className="relative aspect-[9/16] overflow-hidden bg-blue-deep">
-              <video
-                className="absolute inset-0 h-full w-full object-cover"
-                controls
-                playsInline
-                preload="metadata"
-                poster={message.video.poster}
-                aria-label={message.heading}
-              >
-                <source src={message.video.src} type="video/mp4" />
-              </video>
+            <div className="rounded-2xl bg-[linear-gradient(145deg,var(--brand-blue)_0%,var(--brand-blue-deep)_42%,var(--brand-red)_100%)] p-[2.5px] shadow-[0_22px_50px_color-mix(in_srgb,var(--brand-blue)_16%,transparent)]">
+              <div className="rounded-[0.9rem] bg-cream p-1.5 sm:p-2">
+                <div className="relative aspect-[9/16] overflow-hidden rounded-[0.7rem] bg-blue-deep ring-1 ring-inset ring-blue/20">
+                  <video
+                    className="absolute inset-0 h-full w-full object-cover"
+                    controls
+                    playsInline
+                    preload="metadata"
+                    poster={message.video.poster}
+                    aria-label={message.heading}
+                  >
+                    <source src={message.video.src} type="video/mp4" />
+                  </video>
+                </div>
+              </div>
             </div>
           </div>
         </Reveal>
