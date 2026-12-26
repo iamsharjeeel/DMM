@@ -5,12 +5,10 @@ import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
-import { site } from "@/config/site";
 
 export function BookPurchase() {
   const { purchase } = book;
   const { product, checkoutUrl } = bookOrderConfig;
-  const hasCheckout = Boolean(checkoutUrl && /^https?:\/\//i.test(checkoutUrl));
 
   return (
     <Section id={purchase.id} tone="mist">
@@ -32,33 +30,18 @@ export function BookPurchase() {
             <p className="mt-4 text-base leading-relaxed text-ink-soft">
               {product.description}
             </p>
-            {hasCheckout && checkoutUrl ? (
-              <a
-                href={checkoutUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={buttonClassName({
-                  variant: "primary",
-                  size: "lg",
-                  className: "mt-8 w-full",
-                })}
-              >
-                {purchase.ctaLabel}
-              </a>
-            ) : (
-              <a
-                href={`mailto:${site.email}?subject=${encodeURIComponent("Book Order — Transformation")}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={buttonClassName({
-                  variant: "secondary",
-                  size: "lg",
-                  className: "mt-8 w-full",
-                })}
-              >
-                Email to order
-              </a>
-            )}
+            <a
+              href={checkoutUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={buttonClassName({
+                variant: "primary",
+                size: "lg",
+                className: "mt-8 w-full",
+              })}
+            >
+              {purchase.ctaLabel}
+            </a>
           </article>
         </Reveal>
       </Container>

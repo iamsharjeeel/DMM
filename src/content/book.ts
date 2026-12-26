@@ -58,7 +58,7 @@ export const book = {
   purchase: {
     id: "purchase",
     heading: "Get your copy",
-    support: `One paperback copy of Transformation. Questions? Email ${site.email}.`,
-    ctaLabel: "Order now",
+    support: "One paperback copy of Transformation.",
+    ctaLabel: "Order Your Copy — $19.59",
   },
 } as const;
