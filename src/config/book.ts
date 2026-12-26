@@ -10,8 +10,8 @@ export const bookOrderConfig = {
     priceLabel: "$19.59",
     description: "One personal copy to read, underline, and share.",
   },
-  // TODO: Set to the Stripe payment link when ready. Leave null for a live-ready page with no checkout CTA.
-  checkoutUrl: null as string | null,
+  checkoutUrl:
+    "https://links.donaldmayesministries.com/payment-link/6b2f9f10a17ab0498e05949f",
 } as const;
 
 export type BookProduct = typeof bookOrderConfig.product;
