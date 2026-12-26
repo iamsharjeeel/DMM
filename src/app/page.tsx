@@ -1,6 +1,5 @@
 import { ContactSection } from "@/components/sections/ContactSection";
 import { ExperienceList } from "@/components/sections/ExperienceList";
-import { HomeBookBanner } from "@/components/sections/HomeBookBanner";
 import { HomeHero } from "@/components/sections/HomeHero";
 import { MeetPastor } from "@/components/sections/MeetPastor";
 import { MissionVision } from "@/components/sections/MissionVision";
@@ -21,7 +20,6 @@ export const metadata = createMetadata({
 export default function HomePage() {
   return (
     <main id="main">
-      <HomeBookBanner />
       <HomeHero />
       <MeetPastor />
       <ExperienceList />
