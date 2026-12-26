@@ -37,21 +37,21 @@ export default function BookThankYouPage() {
               reconciliation and restoration encourages you.
             </p>
 
-            <div className="mt-10 border-l-2 border-crimson pl-5">
+            <div className="mt-10 border-l-2 border-red pl-5">
               <h2 className="font-display text-2xl text-ink">
                 What happens next
               </h2>
               <ol className="mt-5 space-y-4 text-base leading-relaxed text-ink-soft">
                 {nextSteps.map((step, index) => (
                   <li key={step} className="flex gap-4">
-                    <span className="font-semibold text-crimson">
+                    <span className="font-semibold text-red">
                       {index + 1}.
                     </span>
                     <span>{step}</span>
                   </li>
                 ))}
                 <li className="flex gap-4">
-                  <span className="font-semibold text-crimson">3.</span>
+                  <span className="font-semibold text-red">3.</span>
                   <span>
                     Questions about your order or shipping? Contact the
                     ministry at{" "}
@@ -78,12 +78,16 @@ export default function BookThankYouPage() {
               <ButtonLink href={site.routes.home} size="lg">
                 Return Home
               </ButtonLink>
-              <ButtonLink href={site.routes.episodes} variant="secondary" size="lg">
+              <ButtonLink
+                href={site.routes.episodes}
+                variant="secondary"
+                size="lg"
+              >
                 Watch &amp; Listen
               </ButtonLink>
               <Link
                 href={site.routes.book}
-                className="inline-flex min-h-12 items-center justify-center px-4 text-sm font-semibold text-blue transition-colors hover:text-crimson"
+                className="inline-flex min-h-12 items-center justify-center px-4 text-sm font-semibold text-blue transition-colors hover:text-red"
               >
                 Back to the Book
               </Link>
